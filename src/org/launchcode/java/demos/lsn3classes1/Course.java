@@ -7,7 +7,6 @@ public class Course {
 
     private String subject;
     private Teacher teacher;
-    private HashMap<String,Student> subjectStudentMap = new HashMap<>();
-
+    private ArrayList<Student> enrolledStudents;
 
 }

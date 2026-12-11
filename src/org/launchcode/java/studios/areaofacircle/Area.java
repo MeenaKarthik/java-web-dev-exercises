@@ -6,7 +6,7 @@ import java.util.Scanner;
 public class Area {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
-        Double radius, area;
+        double radius, area;
         while(true) {
             System.out.println("Enter a radius: ");
             try {
